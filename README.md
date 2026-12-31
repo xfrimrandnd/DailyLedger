@@ -1,7 +1,7 @@
 # Daily Ledger 0.9.0
 
-All phases are written. **The Android app has not yet been compiled or run on a device.**
-Only the pure Kotlin rules in `core/` have been tested (20 tests).
+All phases are written. The debug APK builds on GitHub Actions. **The screens have not yet been tried on a phone.**
+Tests passing: 20 for the rules in `core/`, 5 for the database on an emulator.
 
 ## Build
 - **Android Studio:** open this folder, wait for sync, press Run with a phone connected.
@@ -28,7 +28,7 @@ Only the pure Kotlin rules in `core/` have been tested (20 tests).
 - Charts are drawn with Compose Canvas, without a chart library.
 
 ## Not done
-- Compile, device testing and performance tuning.
+- Testing on a real phone and performance tuning.
 - Signed release APK (needs your own signing key).
 
 ## Rules for changes
