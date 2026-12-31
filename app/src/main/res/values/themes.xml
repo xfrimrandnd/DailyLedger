@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ledger_background">#101814</color>
+    <style name="Theme.DailyLedger" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/ledger_background</item>
+    </style>
+</resources>
